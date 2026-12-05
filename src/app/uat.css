@@ -1,0 +1,33 @@
+.uat-environment-banner {
+  position: sticky;
+  top: 0;
+  z-index: 1100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 34px;
+  padding: 6px 16px;
+  color: #593407;
+  background: #fff0bf;
+  border-bottom: 1px solid #d9b85c;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.uat-environment-banner strong { letter-spacing: .08em; }
+
+@media (min-width: 561px) {
+  .uat-environment-banner ~ .app-shell .sidebar {
+    top: 34px;
+    height: calc(100vh - 34px);
+  }
+}
+
+@media (max-width: 480px) {
+  .uat-environment-banner { justify-content: flex-start; }
+}
+
+@media print {
+  .uat-environment-banner { display: none !important; }
+}

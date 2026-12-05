@@ -1,0 +1,56 @@
+.catalog-registration { display: grid; gap: 16px; }
+.catalog-registration button { align-items: center; background: var(--paper); border: 1px solid var(--line); border-radius: 8px; color: var(--ink); cursor: pointer; display: inline-flex; font: inherit; font-weight: 600; gap: 6px; justify-content: center; min-height: 40px; padding: 8px 14px; width: auto; }
+.catalog-registration button:hover:not(:disabled) { background: var(--mint); border-color: var(--primary); color: var(--primary); }
+.catalog-registration button:focus-visible, .catalog-registration input:focus-visible, .catalog-registration select:focus-visible, .catalog-registration textarea:focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; }
+.catalog-registration button:disabled { background: var(--canvas); color: var(--muted); cursor: not-allowed; }
+.catalog-registration input:not([type=radio]):not([type=checkbox]), .catalog-registration select, .catalog-registration textarea { background: var(--paper); border: 1px solid var(--line); border-radius: 8px; box-sizing: border-box; color: var(--ink); font: inherit; min-height: 42px; min-width: 0; padding: 9px 12px; width: 100%; }
+.catalog-registration input:disabled, .catalog-registration select:disabled, .catalog-registration textarea:disabled { background: var(--canvas); color: var(--muted); }
+.catalog-registration input[aria-invalid=true], .catalog-registration select[aria-invalid=true] { border-color: var(--danger); }
+.catalog-registration input[type=radio], .catalog-registration input[type=checkbox] { accent-color: var(--primary); height: 18px; width: 18px; }
+.catalog-registration > header, .catalog-registration-product > header { align-items: center; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; }
+.catalog-registration nav, .catalog-registration footer { display: flex; flex-wrap: wrap; gap: 8px; }
+.catalog-registration nav [aria-current], .catalog-registration nav [aria-current]:hover:not(:disabled), .catalog-registration .catalog-registration-primary-action { background: var(--primary); border-color: var(--primary); color: white; }
+.catalog-registration nav [aria-current]:disabled { background: var(--primary); color: white; opacity: .65; }
+.catalog-registration .catalog-registration-primary-action:hover:not(:disabled) { background: var(--primary-dark); border-color: var(--primary-dark); color: white; }
+.catalog-registration .catalog-registration-primary-action:disabled { opacity: .65; }
+.catalog-registration footer { border-top: 1px solid var(--line); padding-top: 16px; }
+.catalog-registration fieldset { border: 0; display: grid; gap: 16px; margin: 0; min-width: 0; padding: 0; }
+.catalog-registration-grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr)); }
+.catalog-registration-field { display: grid; gap: 6px; min-width: 0; }
+.catalog-registration-field small, .catalog-registration [role=alert] { color: var(--danger, #b42318); }
+.catalog-registration-family, .catalog-registration-kind { border-top: 1px solid var(--line); margin-top: 12px; padding-top: 12px; }
+.catalog-registration-kind-header, .catalog-registration-pack-header { align-items: center; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; margin-bottom: 12px; }
+.catalog-registration-kind-header h4, .catalog-registration-pack-header h5 { font-size: 15px; margin: 0; }
+.catalog-registration-kind-header button, .catalog-registration-pack-header button, .catalog-registration table button { min-height: 34px; padding: 6px 10px; }
+.catalog-registration-add-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.catalog-registration-code-hint { color: var(--muted); font-size: 13px; margin: 10px 0 16px; }
+.catalog-registration-pack-scroll { min-width: 0; overflow-x: auto; }
+.catalog-registration table { border-collapse: collapse; table-layout: fixed; width: 100%; margin: 12px 0; }
+.catalog-registration .pack-name-column { width: 34%; }
+.catalog-registration .pack-conversion-column { width: 24%; }
+.catalog-registration .pack-selection-column { width: 14%; }
+.catalog-registration .pack-action-column { width: 14%; }
+.catalog-registration th, .catalog-registration td { border-bottom: 1px solid var(--line); padding: 10px 8px; text-align: center; vertical-align: middle; }
+.catalog-registration th:first-child, .catalog-registration td:first-child { text-align: left; }
+.catalog-registration th { color: var(--muted); font-size: 13px; }
+.catalog-registration-base-pack { background: var(--mint); }
+.catalog-registration-base-pack small { color: var(--muted); display: block; margin-top: 5px; }
+.catalog-registration table input:not([type=radio]):not([type=checkbox]) { width: 100%; min-width: 50px; }
+.catalog-registration-product { min-width: 0; padding: 20px; }
+.catalog-registration-product > section, .catalog-registration-kind { min-width: 0; }
+.catalog-registration dl { display: grid; grid-template-columns: minmax(90px, 120px) 1fr; gap: 8px; }
+.catalog-registration dd { margin: 0; overflow-wrap: anywhere; }
+.catalog-hierarchy .catalog-variant-children { border: 0; background: transparent; padding: 8px 16px 16px; }
+.catalog-hierarchy .catalog-variant-children table { width: 100%; background: var(--surface, white); }
+.catalog-hierarchy .catalog-variant-branch { background: transparent; border: 0; border-top: 1px solid var(--line); border-radius: 0; }
+@media (max-width: 700px) { .catalog-registration-product { padding: 14px; } .catalog-registration-grid { grid-template-columns: 1fr; } .catalog-registration-kind table { min-width: 580px; } .catalog-registration dl { grid-template-columns: 1fr; } }
+
+/* Identical column grammar for every packaging table, including the read-only five-column view. */
+.catalog-hierarchy .catalog-variant-children { min-width: 0; overflow-x: auto; overscroll-behavior-x: contain; }
+.catalog-hierarchy .catalog-pack-table { border-collapse: collapse; table-layout: fixed; min-width: 680px; }
+.catalog-hierarchy .catalog-pack-table th, .catalog-hierarchy .catalog-pack-table td { padding: 11px 12px; vertical-align: middle; border-bottom: 1px solid var(--line); text-align: center; overflow-wrap: anywhere; }
+.catalog-hierarchy .catalog-pack-table th:first-child { width: 34%; text-align: left; }
+.catalog-hierarchy .catalog-pack-table th:nth-child(2), .catalog-hierarchy .catalog-pack-table td:nth-child(2) { width: 20%; text-align: right; font-variant-numeric: tabular-nums; }
+.catalog-hierarchy .catalog-pack-table thead { background: var(--canvas); color: var(--muted); }
+.catalog-hierarchy .catalog-pack-table .catalog-row-action { display: inline-flex; margin-inline: auto; }
+.catalog-hierarchy .catalog-pack-table th[scope=row] { font-weight: 600; white-space: normal; }

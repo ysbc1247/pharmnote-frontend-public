@@ -1,0 +1,16 @@
+.supplier-statement-pagination { margin: 0 auto; width: max-content; }
+.supplier-statement-measure { pointer-events: none; position: fixed; left: -10000px; top: 0; visibility: hidden; width: 190mm; }
+.supplier-statement-measure [data-print-height] { height: 283mm; }
+.supplier-statement-pagination .supplier-trade-statement { box-sizing: border-box; width: 190mm; overflow-wrap: anywhere; }
+.supplier-statement-pagination .supplier-statement-cut-line { box-sizing: border-box; width: 190mm; }
+.supplier-statement-print-page { background: white; box-sizing: border-box; width: 190mm; min-height: 283mm; margin: 0 0 16px; }
+.supplier-statement-page-number { color: var(--subtle); font-size: 10px; line-height: 14px; margin: 8px 0 0; text-align: right; }
+@media print {
+  @page { size: A4 portrait; margin: 7mm; }
+  .supplier-statement-pagination { display: block; margin: 0 auto; }
+  .supplier-statement-print-page { break-after: page; break-inside: avoid; margin: 0; min-height: 0; }
+  .supplier-statement-print-page:last-child { break-after: auto; }
+  .supplier-statement-print-page .supplier-trade-statement { margin: 0; }
+  .supplier-statement-print-page tr { break-inside: avoid; }
+  .supplier-statement-print-page > div { break-inside: avoid; }
+}

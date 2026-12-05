@@ -1,0 +1,10 @@
+.purchase-request-history { padding: 20px; background: var(--surface, #fff); border: 1px solid var(--line); border-radius: 12px; }
+.purchase-request-history h2 { margin: 0; font-size: 16px; }
+.purchase-history-memo { white-space: pre-wrap; overflow-wrap: anywhere; }
+.purchase-history-remarks { display: grid; gap: 10px; margin: 12px 0 0; padding-left: 20px; }
+.purchase-history-remarks > li { display: list-item; }
+.purchase-history-unknown { color: var(--muted); }
+.supplier-return-memo { display: grid; gap: 6px; margin: 14px 0; font-size: 12px; }
+.supplier-return-memo textarea { width: 100%; min-height: 64px; padding: 10px; border: 1px solid var(--line); border-radius: 8px; resize: vertical; }
+.supplier-modal .supplier-error { flex: 0 0 auto; overflow-wrap: anywhere; }
+.supplier-modal .supplier-error small { display: block; margin-top: 4px; }

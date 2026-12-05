@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="192" viewBox="0 0 560 192" role="img" aria-label="팜노트 PharmNote">
+  <title>팜노트 · PharmNote lockup</title>
+  <g transform="scale(0.1875)">
+    <defs><clipPath id="dclip"><rect width="1024" height="1024" rx="229"></rect></clipPath></defs>
+    <g clip-path="url(#dclip)">
+      <rect width="1024" height="1024" fill="#1E2450"></rect>
+      <path d="M534 613H598V812L566 775L534 812Z" fill="#E4664A"></path>
+      <path d="M643 264C780 338 780 637 643 711Z" fill="#E4664A"></path>
+      <rect x="314" y="235" width="329" height="494" rx="37" fill="#EFEDE7"></rect>
+      <rect x="628" y="222" width="20" height="530" fill="#1E2450"></rect>
+      <rect x="399" y="337" width="58" height="305" rx="29" fill="#E4664A"></rect>
+      <circle cx="491" cy="420" r="83" fill="#E4664A"></circle>
+      <circle cx="491" cy="420" r="32" fill="#EFEDE7"></circle>
+      <rect x="338" y="288" width="71" height="20" rx="10" fill="#E4664A"></rect>
+      <rect x="364" y="263" width="20" height="71" rx="10" fill="#E4664A"></rect>
+    </g>
+  </g>
+  <text x="228" y="92" font-family="Pretendard,'Noto Sans KR','Apple SD Gothic Neo',system-ui,sans-serif" font-size="72" font-weight="700" fill="#EFEDE7">팜노트</text>
+  <text x="230" y="136" font-family="'IBM Plex Mono',ui-monospace,monospace" font-size="24" font-weight="500" letter-spacing="6" fill="#E4664A">PHARMNOTE</text>
+</svg>

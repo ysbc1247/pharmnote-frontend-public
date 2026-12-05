@@ -1,0 +1,9 @@
+.supplier-payment-audit { box-sizing: border-box; max-height: calc(100dvh - 48px); overflow-y: auto; }
+.supplier-payment-audit [data-stage-heading]:focus { outline: none; }
+.supplier-payment-audit :is(.supplier-payment-summary, .supplier-payment-confirm) > div { align-items: flex-start; }
+.supplier-payment-audit :is(.supplier-payment-summary, .supplier-payment-confirm) > div > :last-child { min-width: 0; overflow-wrap: anywhere; text-align: right; }
+.supplier-payment-audit .supplier-payment-inquiry { margin-top: 16px; overflow-wrap: anywhere; }
+.supplier-payment-audit.confirm .supplier-payment-summary { margin: 0; }
+.supplier-payment-audit input[type="date"] { box-sizing: border-box; min-width: 0; width: 100%; }
+.supplier-payment-audit .supplier-payment-fields em { color: var(--danger); font-size: 11px; font-style: normal; }
+.supplier-payment-audit .supplier-payment-error:focus { outline: 2px solid var(--primary); outline-offset: 3px; }
