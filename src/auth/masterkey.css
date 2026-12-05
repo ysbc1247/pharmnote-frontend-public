@@ -1,0 +1,10 @@
+.masterkey-web-banner { position: sticky; top: 0; z-index: 200; display: flex; gap: 16px; align-items: center; justify-content: space-between; padding: 12px 24px; background: #1e2450; color: white; }
+.masterkey-web-banner > div { display: grid; gap: 3px; min-width: 0; }
+.masterkey-web-banner span { color: #c2c8de; font-size: 12px; overflow-wrap: anywhere; }
+.masterkey-web-banner strong { font-size: 15px; overflow-wrap: anywhere; }
+.masterkey-web-banner button { flex-shrink: 0; min-height: 44px; border: 1px solid #626b91; border-radius: 9px; padding: 8px 16px; color: white; background: #394267; cursor: pointer; }
+.masterkey-web-banner button:focus-visible { outline: 3px solid #edb391; outline-offset: 3px; }
+.masterkey-web-content { min-height: calc(100dvh - 72px); }
+.masterkey-web-message { max-width: 520px; margin: 12vh auto; padding: 28px; border-radius: 20px; background: #f6f5f1; color: #252a42; line-height: 1.8; }
+@media (max-width: 600px) { .masterkey-web-banner { padding: 10px 16px; } .masterkey-web-message { margin: 10vh 16px; } }
+@media print { .masterkey-web-banner { display: none !important; } .masterkey-web-content { min-height: 0 !important; } }

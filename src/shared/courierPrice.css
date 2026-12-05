@@ -1,0 +1,15 @@
+.courier-price-review {
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--primary);
+  border-radius: 10px;
+  background: #f0f6fb;
+  color: var(--ink);
+  font-size: 13px;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+  word-break: keep-all;
+}
+
+.courier-price-review p { margin: 6px 0 0; }
+.courier-price-review p:last-child { color: var(--muted); }

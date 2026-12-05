@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="PharmNote app icon — master">
+  <title>PharmNote app icon — master</title>
+  <defs>
+    <mask id="gap" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024">
+      <rect width="1024" height="1024" fill="#fff"/>
+      <rect x="621" y="238" width="19" height="500" fill="#000"/>
+    </mask>
+  </defs>
+  <rect width="1024" height="1024" fill="#1E2450"/>
+  <path d="M533 607H593V811L563 776L533 811Z" fill="#E4664A"/>
+  <g mask="url(#gap)">
+    <rect x="325" y="251" width="310" height="466" rx="35" fill="#EFEDE7"/>
+    <path d="M635 278C765 348 765 630 635 700Z" fill="#E4664A"/>
+  </g>
+  <rect x="406" y="357" width="49" height="257" rx="25" fill="#E4664A"/>
+  <circle cx="484" cy="427" r="70" fill="#E4664A"/>
+  <circle cx="484" cy="427" r="27" fill="#EFEDE7"/>
+  <rect x="348" y="301" width="67" height="19" rx="10" fill="#E4664A"/>
+  <rect x="372" y="277" width="19" height="67" rx="10" fill="#E4664A"/>
+</svg>

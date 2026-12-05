@@ -1,0 +1,41 @@
+.inventory-adjustment-workspace { display: grid; gap: 20px; padding: 24px; }
+.inventory-adjustment-workspace .panel-heading { padding: 0; }
+.inventory-adjustment-controls { display: grid; gap: 20px; min-width: 0; margin: 0; padding: 0; border: 0; }
+.inventory-adjustment-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.inventory-adjustment-controls label { display: grid; gap: 8px; min-width: 0; font-size: 14px; font-weight: 600; }
+.inventory-adjustment-controls :is(input, select, textarea) { box-sizing: border-box; width: 100%; min-width: 0; min-height: 38px; padding: 9px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); color: var(--ink); font: inherit; font-weight: 400; }
+.inventory-adjustment-controls :is(small, .inventory-adjustment-baseline) { color: var(--muted); font-size: 13px; font-weight: 400; line-height: 1.6; }
+.inventory-adjustment-baseline { margin: 0; }
+.inventory-adjustment-actions { display: flex; justify-content: flex-end; gap: 10px; flex-wrap: wrap; }
+.inventory-adjustment-actions button { min-height: 38px; padding: 8px 16px; border-radius: 8px; }
+.inventory-adjustment-receipt { display: grid; gap: 8px; padding: 16px; border: 1px solid var(--line); border-radius: 10px; }
+.inventory-adjustment-backdrop { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: 24px; background: rgb(20 24 28 / 36%); }
+.inventory-adjustment-dialog { display: grid; gap: 18px; width: min(520px, 100%); max-height: calc(100dvh - 48px); overflow-y: auto; box-sizing: border-box; padding: 24px; border-radius: 14px; background: var(--paper); box-shadow: 0 20px 60px rgb(20 24 28 / 18%); }
+.inventory-adjustment-dialog :is(h2, p, dl) { margin: 0; }
+.inventory-adjustment-dialog h2 { font-size: 20px; }
+.inventory-adjustment-dialog p { font-size: 14px; line-height: 1.6; color: var(--muted); }
+.inventory-adjustment-dialog dl { display: grid; gap: 12px; font-size: 14px; }
+.inventory-adjustment-dialog dl > div { display: grid; grid-template-columns: 70px minmax(0, 1fr); gap: 12px; }
+.inventory-adjustment-dialog dt { color: var(--muted); }
+.inventory-adjustment-dialog dd { margin: 0; overflow-wrap: anywhere; white-space: pre-wrap; }
+.inventory-adjustment-dialog .inventory-adjustment-zero { padding: 12px; background: var(--canvas); border: 1px solid var(--line); border-radius: 8px; color: var(--ink); }
+.inventory-adjustment-dialog > [role="alert"] { display: block; overflow-wrap: anywhere; }
+.inventory-adjustment-dialog [role="alert"] small { display: block; margin-top: 8px; }
+@media (max-width: 760px) { .inventory-adjustment-grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* QA-67 balances stay inside the workspace; tables own horizontal scrolling. */
+.inventory-balances-workspace{display:grid;gap:14px;min-width:0;max-width:100%}
+.inventory-balance-filters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:end;padding:16px;background:var(--paper,#fff);border:1px solid var(--line,#dce3ea);border-radius:10px}
+.inventory-balance-filters label,.inventory-search-select{display:grid;gap:7px;min-width:0;font-size:13px;font-weight:600}
+.inventory-balance-filters :is(input:not([type=checkbox]),select),.inventory-search-select>button{width:100%;box-sizing:border-box;min-width:0;min-height:38px;padding:8px 10px;border:1px solid var(--line,#ccd5de);border-radius:7px;background:var(--paper,#fff);color:var(--ink,#1d2939);font:inherit;font-weight:400}
+.inventory-balance-filters .checkbox-field{display:flex;gap:8px;align-items:center;min-height:38px}
+.inventory-search-select{position:relative}.inventory-search-select>button{display:flex;align-items:center;justify-content:space-between;gap:8px;text-align:left}.inventory-search-select>button span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.inventory-select-popup{position:absolute;top:100%;left:0;right:0;z-index:10;padding:8px;border:1px solid var(--line,#ccd5de);border-radius:8px;background:#fff;box-shadow:0 8px 24px rgb(16 24 40 / 14%)}
+.inventory-select-popup [role=listbox]{max-height:220px;overflow:auto;margin-top:6px}.inventory-select-popup [role=option]{display:block;width:100%;padding:9px;border:0;text-align:left;background:#fff;color:var(--ink,#1d2939);font:inherit;white-space:normal}.inventory-select-popup [role=option]:is(.focused,[aria-selected=true]){background:#edf4fb;color:#1d5fa8}
+.inventory-balance-summary{margin:0;padding:12px 16px;background:#edf4fb;border:1px solid #d6e4f2;border-radius:8px;font-size:13px;line-height:1.7}.inventory-level-guide{margin:0;color:var(--muted,#667085);font-size:12px;line-height:1.6}
+.inventory-balances-table{max-width:100%;min-width:0;overflow:auto;max-height:60dvh;border:1px solid var(--line,#dce3ea);border-radius:9px;background:#fff}
+.inventory-balances-table table{width:100%;min-width:1080px;border-collapse:collapse;font-size:13px}.inventory-balances-table :is(th,td){padding:11px 12px;border-bottom:1px solid var(--line,#e6eaf0);text-align:left;vertical-align:middle}.inventory-balances-table th{position:sticky;top:0;z-index:1;background:#f5f7fa;white-space:nowrap}.inventory-balances-table tbody tr:hover{background:#f5f8fc}.inventory-balances-table .numeric{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.inventory-balances-table small{display:block;margin-top:4px;color:var(--muted,#667085)}
+.inventory-family-name{display:block;max-width:150px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.inventory-stock-badge{display:inline-block;white-space:nowrap;padding:4px 8px;border-radius:6px;background:#eef4f7;font-size:12px}.inventory-stock-badge.warning{background:#fff0dd;color:#9c4a07}
+.inventory-balance-detail{width:min(640px,100%);max-height:85dvh;overflow:auto;padding:24px;box-sizing:border-box;display:grid;gap:16px}.inventory-balance-detail>header{display:flex;justify-content:space-between;gap:12px;align-items:center}.inventory-balance-detail dl{display:grid;gap:10px}.inventory-balance-detail dl>div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:14px}.inventory-balance-detail dd{margin:0;overflow-wrap:anywhere}.inventory-balance-detail footer{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+.inventory-balances-workspace>.modal-backdrop{position:fixed;inset:0;z-index:1200;display:grid;place-items:center;padding:24px;background:rgb(15 23 42 / 48%)}
+@media(max-width:1100px){.inventory-balance-filters{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:760px){.inventory-balance-filters{grid-template-columns:repeat(2,minmax(0,1fr))}.inventory-balance-detail{padding:16px}}

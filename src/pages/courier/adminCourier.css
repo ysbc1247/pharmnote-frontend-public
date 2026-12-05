@@ -1,0 +1,214 @@
+/* Courier owns its compact list geometry; shared panel styles must not make it a split workspace. */
+.admin-courier-page .admin-courier-workspace {
+  display: block;
+}
+
+.admin-courier-page .admin-courier-list-panel table {
+  width: 100%;
+  min-width: 880px;
+  border-collapse: collapse;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.admin-courier-page .admin-courier-list-panel th {
+  padding: 10px 14px;
+  background: var(--surface-muted, #f6f7fb);
+  color: var(--muted);
+  text-align: left;
+  white-space: nowrap;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.admin-courier-page .admin-courier-list-panel td {
+  padding: 14px;
+  border-top: 1px solid var(--line);
+  color: var(--ink);
+  vertical-align: middle;
+  font-weight: 400;
+}
+
+.admin-courier-page .admin-courier-list-panel tbody tr {
+  cursor: default;
+}
+
+.admin-courier-page .admin-courier-list-panel td button {
+  color: var(--primary);
+  font: inherit;
+  white-space: nowrap;
+}
+
+.admin-courier-page .admin-courier-list-panel td strong {
+  font-size: inherit;
+  font-weight: 600;
+}
+
+.admin-courier-page .admin-courier-list-panel td small {
+  font-size: 11px;
+  font-weight: 400;
+}
+
+.admin-courier-page .admin-courier-list-panel .numeric {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.admin-courier-page .admin-courier-filters {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.admin-courier-page .admin-courier-filters label {
+  min-width: 0;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.admin-courier-page .admin-courier-filters input,
+.admin-courier-page .admin-courier-filters select {
+  width: 100%;
+  min-height: 36px;
+  border-color: var(--line);
+  font-size: 12px;
+}
+
+.admin-courier-page .admin-courier-search {
+  grid-column: span 3;
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+
+.admin-courier-page .admin-courier-detail {
+  width: 100%;
+}
+
+.admin-courier-page .admin-courier-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+}
+
+.admin-courier-page .admin-courier-check input {
+  width: 16px;
+  height: 16px;
+  min-height: 0;
+  margin: 0;
+}
+
+.admin-courier-metrics {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.admin-courier-metrics article {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.admin-courier-metrics strong {
+  color: var(--ink);
+  font-size: 24px;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+}
+
+.admin-courier-metrics strong small {
+  margin-left: 5px;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.admin-courier-metrics p {
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.admin-courier-metrics .has-warning strong,
+.admin-courier-stock-warning {
+  color: #a34440;
+}
+
+.admin-courier-stock-warning {
+  display: inline-block;
+  padding: 3px 6px;
+  border-radius: 5px;
+  background: #fff0ee;
+  white-space: nowrap;
+}
+
+.admin-courier-stock-unknown {
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.admin-courier-statement-links {
+  padding: 18px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.admin-courier-statement-links h3 {
+  margin: 0 0 12px;
+  font-size: 14px;
+}
+
+.admin-courier-statement-links > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.admin-courier-statement-links p {
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.admin-courier-page > .modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: auto;
+  padding: 24px;
+  background: rgb(15 23 42 / 48%);
+}
+
+.admin-courier-page .admin-courier-dialog {
+  width: min(520px, 100%);
+  max-height: calc(100dvh - 48px);
+  overflow-y: auto;
+  margin: 0;
+}
+
+.admin-courier-page .admin-courier-list-panel button:focus-visible,
+.admin-courier-page .admin-courier-back:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 4px;
+}
+
+@media (max-width: 760px) {
+  .admin-courier-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .admin-courier-page .admin-courier-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .admin-courier-page .admin-courier-search {
+    grid-column: 1 / -1;
+  }
+}
+
+.admin-courier-stock-check{padding:14px;border:1px solid #ead7b9;border-radius:9px;background:#fff8ed;display:grid;gap:12px;min-width:0}.admin-courier-stock-check p{margin:0;font-size:13px;line-height:1.6}.admin-courier-stock-check>.secondary-button{justify-self:start}.admin-courier-stock-check .report-table-wrap{max-width:100%;overflow:auto}.admin-courier-stock-check table{width:100%;min-width:520px;border-collapse:collapse}.admin-courier-stock-check :is(th,td){padding:9px;text-align:left;border-bottom:1px solid #eadfcf}.admin-courier-stock-check .numeric{text-align:right;white-space:nowrap}.admin-courier-stock-check small{display:block;margin-top:4px}

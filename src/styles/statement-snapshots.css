@@ -1,0 +1,2 @@
+.supplier-statement-lines tr.tax td { text-align: right; font-variant-numeric: tabular-nums; }
+.supplier-statement-lines tr.tax th { font-weight: 400; }

@@ -1,0 +1,21 @@
+.admin-user-pagination {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 14px;
+  border-top: 1px solid var(--line, #cfd6db);
+  color: var(--muted, #5b6470);
+  font-size: 12px;
+}
+.admin-user-pagination > span { margin-right: auto; }
+.admin-user-pagination button {
+  min-height: 30px;
+  padding: 4px 9px;
+  border: 1px solid var(--line, #cfd6db);
+  border-radius: 5px;
+  background: #fff;
+  color: inherit;
+  font: inherit;
+}
+.admin-user-pagination button:disabled { opacity: .45; cursor: default; }

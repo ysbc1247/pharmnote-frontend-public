@@ -1,0 +1,31 @@
+.payment-receipt-stack { display: grid; gap: 14px; margin-top: 16px; min-width: 0; }
+.payment-receipt-card { padding: 18px 20px; background: var(--paper); border: 1px solid var(--line); border-radius: 12px; min-width: 0; }
+.payment-receipt-card header { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.payment-receipt-card h2 { margin: 0; font-size: 17px; overflow-wrap: anywhere; }
+.payment-receipt-card.is-reversed h2 { text-decoration: line-through; color: var(--muted); }
+.payment-receipt-status { padding: 4px 9px; color: #146b74; background: #e3f2ea; border-radius: 6px; font-size: 11px; font-weight: 700; }
+.payment-receipt-status.corrected { color: #7a4700; background: #f6ecd9; }
+.payment-receipt-metrics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+.payment-receipt-metrics > div { display: grid; gap: 4px; padding: 12px; background: var(--canvas); border: 1px solid var(--line); border-radius: 10px; }
+.payment-receipt-metrics span, .payment-receipt-metrics small { font-size: 11px; color: var(--muted); }
+.payment-receipt-metrics strong { font-size: 18px; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.payment-receipt-facts { margin: 14px 0 0; }
+.payment-receipt-facts > div { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 14px; padding: 11px 0; border-bottom: 1px solid var(--line); line-height: 1.5; }
+.payment-receipt-facts dt { color: var(--muted); font-size: 12px; }
+.payment-receipt-facts dd { margin: 0; font-size: 12.5px; font-weight: 600; white-space: pre-wrap; overflow-wrap: anywhere; word-break: keep-all; }
+.payment-receipt-note { padding: 13px 16px; margin: 0; background: var(--canvas); border: 1px solid var(--line); border-radius: 9px; color: var(--muted); font-size: 12px; line-height: 1.7; word-break: keep-all; }
+.payment-receipt-note.correction { background: #fff8ed; color: #7a4700; }
+.payment-receipt-link { display: inline-flex; padding: 7px 0; color: var(--primary); font-size: 12px; font-weight: 700; }
+.payment-receipt-table { margin-top: 14px; }
+.payment-receipt-table th, .payment-receipt-table td { font-size: 12px; padding: 12px; }
+.payment-receipt-table small { display: block; color: var(--muted); margin-top: 4px; }
+.payment-admin-filters { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+.payment-admin-filters input { max-width: 420px; min-height: 36px; }
+.payment-admin-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
+.payment-reversal-dialog { width: min(520px, calc(100vw - 32px)); max-height: calc(100dvh - 32px); overflow: auto; padding: 24px; background: var(--paper); border: 1px solid var(--line); border-radius: 14px; }
+.payment-reversal-dialog h2 { font-size: 19px; margin: 0 0 12px; }
+.payment-reversal-dialog p { font-size: 13px; line-height: 1.6; word-break: keep-all; }
+.payment-reversal-dialog label { display: grid; gap: 8px; margin-top: 16px; font-size: 12px; }
+.payment-reversal-dialog textarea { width: 100%; min-height: 100px; padding: 10px; resize: vertical; border: 1px solid var(--line); border-radius: 8px; }
+.payment-reversal-dialog footer { display: flex; justify-content: flex-end; gap: 10px; margin-top: 18px; }
+@media (max-width: 600px) { .payment-receipt-metrics { grid-template-columns: 1fr; } .payment-receipt-facts > div { grid-template-columns: 108px minmax(0, 1fr); gap: 10px; } }

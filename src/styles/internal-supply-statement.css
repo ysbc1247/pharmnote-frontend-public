@@ -1,0 +1,41 @@
+.central-statement-overlay { position: fixed; inset: 0; z-index: 100; display: flex; justify-content: flex-end; background: rgb(9 20 33 / 45%); }
+.central-statement-drawer { width: min(100%, 560px); height: 100%; display: flex; flex-direction: column; background: white; box-shadow: -12px 0 32px rgb(9 20 33 / 20%); color: var(--ink); }
+.central-statement-drawer > header, .central-statement-drawer > footer { display: flex; align-items: center; gap: 10px; padding: 16px 20px; flex: none; }
+.central-statement-drawer > header { min-height: 60px; padding-block: 14px; border-bottom: 1px solid var(--line); }
+.central-statement-drawer > header h2 { margin: 0; font-size: 15px; }
+.central-statement-drawer > header button { margin-left: auto; min-width: 28px; min-height: 28px; width: 28px; height: 28px; padding: 0; flex: none; font-size: 20px; font-weight: 400; }
+.central-statement-drawer > header h2 { overflow-wrap: anywhere; }
+.central-statement-drawer > footer { justify-content: flex-end; border-top: 1px solid var(--line); }
+.central-statement-drawer button { min-height: 34px; padding: 8px 14px; border-radius: 6px; font-size: 12px; }
+.central-statement-content { flex: 1; min-height: 0; overflow-y: auto; padding: 20px; }
+.central-statement-paper { padding: 18px; border: 1px solid var(--line); border-radius: 10px; }
+.central-statement-paper > header { display: flex; align-items: start; gap: 10px; margin-bottom: 14px; }
+.central-statement-paper > header h3 { margin: 0; font-size: 16px; }
+.central-statement-paper > header p { margin: 4px 0 0; font-size: 11px; color: var(--muted); overflow-wrap: anywhere; }
+.central-statement-paper > header > span { margin-left: auto; flex: none; padding: 4px 8px; border-radius: 4px; font-size: 11px; font-weight: 700; color: var(--primary); background: #eaf3ff; }
+.central-statement-parties { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 0 0 14px; font-size: 12px; }
+.central-statement-parties dt, .central-statement-totals dt { color: var(--muted); }
+.central-statement-parties dd { margin: 4px 0 0; overflow-wrap: anywhere; }
+.central-statement-parties small, .central-statement-paper td small { display: block; margin-top: 3px; font-size: 10px; line-height: 1.5; color: var(--muted); }
+.central-statement-table-wrap { overflow-x: auto; }
+.central-statement-paper table { width: 100%; border-collapse: collapse; font-size: 12px; }
+.central-statement-paper th { padding: 7px 4px; color: var(--muted); font-weight: 500; border-bottom: 1px solid var(--line); }
+.central-statement-paper td { padding: 8px 4px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.central-statement-paper th:first-child, .central-statement-paper td:first-child { text-align: left; width: 48%; word-break: keep-all; overflow-wrap: anywhere; }
+.central-statement-paper th:not(:first-child), .central-statement-paper td:not(:first-child) { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.central-statement-paper td strong { font-weight: 500; }
+.central-statement-totals { display: grid; gap: 8px; margin: 14px 0 0; font-size: 12px; }
+.central-statement-totals > div { display: flex; justify-content: space-between; gap: 12px; }
+.central-statement-totals dd { margin: 0; font-variant-numeric: tabular-nums; }
+.central-statement-totals .total { padding: 10px 0; border-top: 2px solid var(--ink); font-size: 16px; font-weight: 700; }
+.central-statement-note { margin: 12px 0 0; color: var(--muted); font-size: 11px; line-height: 1.7; }
+
+@media print {
+  body:has(.central-statement-overlay) > :not(.central-statement-overlay) { display: none !important; }
+  .central-statement-overlay { position: static; display: block; background: none; }
+  .central-statement-drawer { width: 100%; height: auto; display: block; box-shadow: none; }
+  .central-statement-drawer > header, .central-statement-drawer > footer { display: none; }
+  .central-statement-content { padding: 0; overflow: visible; }
+  .central-statement-table-wrap { overflow: visible; }
+  .central-statement-paper { break-inside: avoid; }
+}

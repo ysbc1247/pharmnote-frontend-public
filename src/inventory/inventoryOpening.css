@@ -1,0 +1,21 @@
+.opening-workspace{display:grid;gap:20px;min-width:0}.opening-workspace header p{color:var(--muted,#5b6470);line-height:1.6;margin:6px 0}.opening-workspace label{display:grid;gap:7px;font-size:13px;font-weight:600}.opening-workspace input:not([type=checkbox]),.opening-workspace select,.opening-workspace textarea{border:1px solid var(--border,#cfd6db);border-radius:7px;padding:10px;min-width:0;width:100%;box-sizing:border-box;background:#fff}.opening-workspace input:disabled{background:#f1f4f6;color:#8a93a0}.opening-toolbar{display:grid;grid-template-columns:1fr 1.5fr auto;gap:16px;align-items:end}.opening-workspace .checkbox-field,.opening-review .checkbox-field{display:flex;align-items:center;gap:8px}.opening-table-wrap{overflow:auto;border:1px solid var(--border,#cfd6db);border-radius:9px;max-width:100%}.opening-table-wrap table{width:100%;border-collapse:collapse;min-width:660px}.opening-table-wrap th,.opening-table-wrap td{padding:12px;text-align:left;border-bottom:1px solid #e6eaee;vertical-align:middle}.opening-table-wrap th{position:sticky;top:0;background:#f3f6f9;z-index:1;white-space:nowrap}.opening-table-wrap small{display:block;color:#5b6470;font-size:12px;margin-top:6px}.opening-table-wrap td input{max-width:160px}.opening-review-bar{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:16px;background:#edf4fb;border-radius:8px}.opening-empty{padding:24px;color:#5b6470}.opening-history{display:grid;gap:12px}.opening-history-list{display:flex;flex-wrap:wrap;gap:8px}.opening-history-list button{padding:10px;background:#fff;border:1px solid #cfd6db;border-radius:6px}.opening-history h4,.opening-history p{padding:0 12px}.opening-review{max-width:800px;display:grid;gap:16px;max-height:85dvh;overflow:auto}.opening-review .opening-table-wrap{max-height:40dvh}.opening-review footer{display:flex;justify-content:flex-end;gap:10px}.opening-review table{min-width:460px}@media(max-width:800px){.opening-toolbar{grid-template-columns:1fr 1fr}.opening-toolbar .checkbox-field{grid-column:1/-1}.opening-review-bar{align-items:stretch;flex-direction:column}.opening-workspace .opening-table-wrap{max-height:65dvh}}
+
+.opening-workspace > .modal-backdrop{position:fixed;inset:0;z-index:1200;display:grid;place-items:center;padding:24px;background:rgb(15 23 42 / 48%)}.opening-review{width:min(800px,100%);padding:24px;box-sizing:border-box}
+
+.opening-workspace .opening-review{width:min(800px,100%);max-width:800px}.opening-workspace .opening-review input[type=checkbox]{width:auto;flex-shrink:0}
+
+/* QA-65 bulk entry: scoped compact controls and a persistent review action. */
+.opening-workspace .opening-toolbar{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.opening-workspace .opening-summary{margin:0;padding:12px 16px;border:1px solid var(--line,#dae1e7);border-radius:8px;background:var(--canvas,#f5f7fa);line-height:1.7;font-size:13px}
+.opening-workspace .opening-summary button{font:inherit;border:0;background:none;color:var(--brand,#1d5fa8);text-decoration:underline;cursor:pointer}
+.opening-workspace .opening-table-wrap{max-height:56dvh}
+.opening-workspace .opening-table-wrap table{min-width:920px}
+.opening-workspace .opening-table-wrap :is(th,td):nth-child(n+2):not(:nth-child(3)),.opening-workspace .opening-table-wrap input{text-align:right;font-variant-numeric:tabular-nums}
+.opening-workspace .opening-table-wrap input[aria-invalid=true]{border-color:#b3261e;background:#fff6f5}
+.opening-workspace .opening-review-bar{position:sticky;bottom:12px;z-index:3;box-shadow:0 4px 20px rgb(16 24 40 / 10%);flex-wrap:wrap;border:1px solid #cad9e8}
+.opening-workspace .opening-review-bar span{flex:1;min-width:240px;line-height:1.7}
+.opening-workspace .opening-review .opening-table-wrap table{min-width:460px}
+.opening-workspace .opening-review .opening-table-wrap :is(th,td):nth-child(n+2){text-align:right}
+.opening-workspace .opening-history .opening-table-wrap :is(th,td):nth-child(n+2){text-align:right}
+@media(max-width:1100px){.opening-workspace .opening-toolbar{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.opening-workspace .opening-toolbar{grid-template-columns:repeat(2,minmax(0,1fr))}.opening-workspace .opening-review-bar{bottom:64px}}
